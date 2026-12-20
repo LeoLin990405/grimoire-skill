@@ -300,7 +300,7 @@ If Grimoire saves you a parse, consider leaving a ⭐.
 
 ## 📄 License & attribution
 
-Grimoire is licensed under the [MIT License](LICENSE), Copyright (c) 2026 LeoLin990405.
+Grimoire is licensed under the [MITNC-1.0 (`LicenseRef-MITNC-1.0`)](LICENSE), Copyright (c) 2026 LeoLin990405.
 
 Bundled skills keep their own license files: [`skills/mineru/LICENSE`](skills/mineru/LICENSE) and
 [`skills/youtube-clipper/LICENSE`](skills/youtube-clipper/LICENSE) are both MIT, with the YouTube
